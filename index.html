@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the proposed Nowhere’s End 2027 tour of Renaissance faires and conventions, with dates, venue links, and a printable map.">
+  <title>2027 Tour · Nowhere’s End Absinthe</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="tour.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="brand">Nowhere’s End Absinthe</p>
+        <h1>2027 Tour</h1>
+        <p class="intro">Renaissance faires and conventions across the United States. Proposed stops, with a focus on Arizona, California, and Texas.</p>
+      </div>
+      <a class="print" href="assets/2027-tour-map.pdf">Printable Letter map <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section class="map-section" aria-labelledby="map-title">
+      <h2 id="map-title">Tour map</h2>
+      <div class="map">
+        <img src="assets/states.svg" width="720" height="440" alt="Contiguous United States">
+        <svg class="route" viewBox="0 0 720 440" aria-hidden="true">
+          <path d="M165.2 286.5 L82.8 257.3 L88 281.6 L369.4 351.9"/>
+        </svg>
+        <div id="pins"></div>
+      </div>
+      <div class="legend"><span><i></i>Proposed distribution route</span><span><b></b>Distribution stop</span></div>
+    </section>
+
+    <section aria-labelledby="schedule-title">
+      <h2 id="schedule-title">Tour schedule</h2>
+      <p class="schedule-note">Dates are event windows. Check the organizer’s schedule before traveling. Beverage participation is pending approval.</p>
+      <ol id="events"></ol>
+      <noscript><p>Open the printable Letter map for the full timeline.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>
